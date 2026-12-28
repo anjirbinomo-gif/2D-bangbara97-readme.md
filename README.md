@@ -1,5 +1,5 @@
 # 2D-bangbara97-readme.md buatkan video bergaya Animasi 2D, garis lembut, cat air hangat, palet cokelat dan hijau pudar, cahaya redup lembut, 16:9. Karakter dan pakaian harus sama persis dengan gambar referensi.
-
+tambahkan motion graffic yang detail,suara sound harus detail profesional.
 
 
 
